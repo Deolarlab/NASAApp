@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">NASA Lab App</string>
+    <string name="nasa_title">NASA Image of the Day</string>
+    <string name="enter_date_hint">Enter a date to search the NASA APOD API.</string>
+    <string name="search_button">Search</string>
+    <string name="save_button">Save to Favourites</string>
+    <string name="saved_items">Saved Items</string>
+    <string name="help_title">Help</string>
+    <string name="help_message">Enter a date in yyyy-mm-dd format, tap Search, then save the result if you want it in the database. Tap Saved Items to view saved records. Long press any saved item to delete it.</string>
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="menu_home">Main Menu</string>
+    <string name="enter_date">Please enter a date first.</string>
+    <string name="search_before_save">Search for a NASA record before saving.</string>
+    <string name="saved_successfully">Saved successfully.</string>
+    <string name="deleted_successfully">Deleted successfully.</string>
+    <string name="delete_title">Delete item</string>
+    <string name="delete_message">Delete %1$s from favourites?</string>
+    <string name="delete_yes">Yes</string>
+    <string name="delete_no">No</string>
+    <string name="error_loading">Error loading NASA data:</string>
+    <string name="open_image">Open image in browser</string>
+    <string name="default_title">Result title will appear here</string>
+    <string name="default_date">Result date will appear here</string>
+    <string name="default_explanation">Result explanation will appear here</string>
+    <string name="default_url">Result URL will appear here</string>
+</resources>
